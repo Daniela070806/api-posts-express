@@ -1,0 +1,3 @@
+Se completó la API de posts agregando los métodos PUT y DELETE.
+El método PUT permite actualizar un post existente mediante su id, mientras que DELETE elimina un post del sistema.
+Ambos manejan correctamente errores cuando el recurso no existe y siguen las convenciones REST.
